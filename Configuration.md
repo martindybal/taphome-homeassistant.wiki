@@ -1,6 +1,12 @@
 ## Basic setup
-You need to expose the devices via [TapHome cloud api](https://taphome.com/CZ/support/601227274). 
-You'll need device ids and authorization token. **Do not share your token anywhere!**
+You need to expose the devices via [TapHome cloud api](https://taphome.com/en/support/601227274).
+To add the Cloud API interface in TapHome app you have to go in
+_Settings -> Shared devices -> Add new interface -> Cloud API_.
+
+Then choose the devices you want to expose to Home Assistant using the _Add device_ option.
+
+Every exposed device has a numeric id, you have to take these ids, the authorization token at top of the screen and insert in Home Assistant integration configuration file as show below. **Do not share your token anywhere!**
+
 
 ```yaml
 taphome:
