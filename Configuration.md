@@ -10,11 +10,9 @@ Every exposed device has a numeric id, you have to take these ids, the authoriza
 
 ```yaml
 taphome:
-  language: en
   cores:
     - token: 00000000-0000-0000-0000-000000000000
 ```
-[List of supported languages](https://github.com/martindybal/taphome-homeassistant/tree/production/translations). Feel free to add your own :-). English is default language.
 
 ## Switches
 Switches can be add like this:
