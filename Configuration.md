@@ -1,3 +1,6 @@
+## Do you need help?
+I would be happy to configure your TapHome integration, integrate gadgets from Home Assistant to TapHome or set up complex smart rules for you. Feel free to contact me [dybal.it](https://www.dybal.it/).
+
 ## Basic setup
 You need to expose the devices via [TapHome API](https://taphome.com/en/support/601227274).
 To add the TapHome API interface in TapHome app you have to go to
@@ -13,9 +16,6 @@ The prefered way is local access with webhook (local_push). You have to provide 
 ## YAML Configuration
 
 The integration is configured in `configuration.yaml`. Each TapHome core is defined under `taphome.cores`. Every core requires an authentication token and at least one platform configuration.
-
-### Do you need help?
-I would be happy to configure your TapHome integration, integrate gadgets from Home Assistant to TapHome or set up complex smart rules for you. Feel free to contact me [dybal.it](https://www.dybal.it/).
 
 ### Core options
 
