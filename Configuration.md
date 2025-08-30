@@ -24,9 +24,9 @@ Each entry under `cores` supports the following keys:
 | Option | Type | Description |
 | --- | --- | --- |
 | `token` | string | **Required.** API token of the TapHome core. |
-| `id` | string | **Required when multiple core is used.** String identifier of core. Use any like `appartment_8` or `primary`. |
+| `id` | string | **Required when multiple cores are used.** String identifier of core, e.g., `apartment_8` or `primary`. |
 | `api_url` | string | API URL of your core `http://192.168.1.3/api/TapHomeApi/v1`. |
-| `webhook_id` | string | Register a webhook for push updates in Home Assistnat e.g. `taphome_primary`. |
+| `webhook_id` | string | Register a webhook for push updates in Home Assistant, e.g., `taphome_primary`. |
 | `use_description_as_entity_id` | bool | Use TapHome device descriptions as entity IDs. |
 | `use_description_as_name` | bool | Use TapHome device descriptions as entity names. |
 | `enabled_attributes` | list | Extra attributes to expose. Allowed values: `taphome_id`, `taphome_name`, `taphome_description`, `taphome_category`, `taphome_zone`, `taphome_operation_mode`. |
@@ -43,7 +43,7 @@ lights:
     effect_id: 22222
 ```
 
-**Use the`unique_id` parameter with caution. It is not usually necessary because the integration generates it based on a combination of the TapHome device ID, domain, and value type.**
+**Use the `unique_id` parameter with caution. It is not usually necessary because the integration generates it based on a combination of the TapHome device ID, domain, and value type.**
 
 ### Platforms
 
