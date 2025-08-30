@@ -10,7 +10,7 @@ Every exposed device has a numeric id, you have to take these ids, the authoriza
 ### Local access
 The prefered way is local access with webhook (local_push). You have to provide `api_url` in your config. Format is _http://{Your_Core_IP}/api/cloudapi/v1_. Make sure that your core Ip address'll not change in the future.
 
-## Configuration
+## YAML Configuration
 
 The integration is configured in `configuration.yaml`. Each TapHome core is defined under `taphome.cores`. Every core requires an authentication token and at least one platform configuration.
 
